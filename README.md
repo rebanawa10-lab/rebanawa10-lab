@@ -12,7 +12,7 @@ Strong RDBMS expertise in SQL Server, Azure SQL, AWS RDS, Oracle, MySQL, and oth
 Core AI Technologies: Generative AI, AI Agent Planning and Tool Execution, Agentic AI, RAG with Embeddings and pgvector-based Vector Search, LLM Integration, and Backend API Integration.
 
 
-**[Visit My Portfolio](https://raulbanawa.pages.dev)/)**
+**[Visit My Portfolio](https://raulbanawa.pages.dev/)**
 
 ## Technologies
 - **AI / Generative AI:** LLMs, RAG, AI Agents, Agentic AI, Vector Database, Tool Calling, Agent Planning, Knowledge Base Integration, LangChain, LangGraph, LangSmith, Supervisor-based Multi-Agent System, LLM Token Usage Tracking & Analytics, Conversation Memory, Jupyter, Docling, NumPy
