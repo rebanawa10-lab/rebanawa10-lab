@@ -19,10 +19,10 @@ Core AI Technologies: Generative AI, AI Agent Planning and Tool Execution, Agent
 - **AI / Platforms:** OpenAI, Groq, Hugging Face, Tkinter, Boto3, PyTorch
 - **Frontend:** React, Angular, TypeScript, JavaScript, C#, HTML, Material UI, Vite, AG Grid, Chart.js, AJAX
 - **Backend:** Node.js, FastAPI, Python, AWS Elastic Beanstalk AWS EC2, Uvicorn, APIs, WebSocket, Web Services, ASP.NET Core MVC, ASP.NET Core Web API, Razor
-- **Cloud / DevOps:** Azure, AWS, Terraform, Vercel, Render, Docker, Minikube, Kubernetes, Linux, IIS, Jenkins, CI/CD Pipelines, YAML, GitHub, NSSM
+- **Cloud / Infrastructure / DevOps:** Cloudflare (CDN, DNS Management, Pages), AWS (EC2, RDS, S3), Azure (App Service, SQL Database), Jenkins, CI/CD Pipelines, GitHub, Terraform, Vercel, Render, Docker, Minikube, Kubernetes, Linux, IIS, YAML
 - **State Management:** Redux, Angular Signals
 - **Security:** Swagger UI, OAuth, JWT, SAML, SSO, Microsoft Entra ID
-- **Databases / Integration:** SQL Server, Azure SQL, AWS PostgreSQL, Oracle, MySQL, DBeaver, Supabase, MariaDB, Redis, Access, Informix, dBase, Oracle PL/SQL, Talend Data Integration
+- **Databases / Integration:** Talend Data Integration, SQL Server, Azure SQL, AWS PostgreSQL, Oracle, MySQL, DBeaver, Supabase, MariaDB, Redis, Access, Informix, dBase, Oracle PL/SQL, 
 - **Testing / Tools:** Playwright, Karma, Jasmine, Visual Studio, Visual Studio Code, PowerShell, VBA, VBScript
 - **Reporting / Legacy:** jsPDF, jsPDF-AutoTable, MS Report Builder, SQL Server Reporting Services (SSRS), JSON, XML, XSLT, MVS (COBOL, JCL), Pro*COBOL, Clipper,Crystal Reports
 - **Ticketing:** JIRA, Zendesk
